@@ -1,0 +1,9 @@
+streamlit>=1.35,<2
+langchain>=1.0,<2
+langchain-google-genai>=4.4,<5
+langchain-community>=0.4,<1
+langchain-text-splitters>=1,<2
+pypdf2>=3,<4
+python-dotenv>=1,<2
+faiss-cpu>=1.9,<2
+sentence-transformers>=3,<6
